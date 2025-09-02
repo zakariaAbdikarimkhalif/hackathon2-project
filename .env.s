@@ -1,0 +1,5 @@
+DB_HOST=localhost
+DB_USER=your_mysql_username
+DB_PASSWORD=your_mysql_password
+DB_NAME=recipe_recommender
+OPENAI_API_KEY=your_openai_api_key
